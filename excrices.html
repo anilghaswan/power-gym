@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excrices page</title>
+    <link rel="stylesheet" href="excrices.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Power Gym</h1>
+      <nav>
+        <a href="file:///C:/Users/ACS/OneDrive/Desktop/fitlife/index.html"
+          >Home</a
+        >
+        <a href="#services">Services</a>
+        <a href="#excrices">Excrices</a>
+        <a href="#pricing" class="price-12"
+          >Pricing<i class="fa-solid fa-angle-down"></i
+        ></a>
+        <!-- .. -->
+        <div class="pricing-12">
+          <h3>Membership Plans</h3>
+          <ol type="1">
+            <li>Monthly</li>
+            <li>Qutralaiy</li>
+            <li>Yearly</li>
+          </ol>
+        </div>
+        <!-- ... -->
+        <a href="file:///C:/Users/ACS/OneDrive/Desktop/fitlife/contect.html"
+          >Contact</a
+        >
+        <button id="login-btn" onclick="hideshow()">
+          <a href="file:///C:/Users/ACS/OneDrive/Desktop/fitlife/login.html"
+            >login</a
+          >
+        </button>
+      </nav>
+    </header>
+    <!-- ......card ...... -->
+    <div class="main"></div>
+
+    <script>
+      const e = {
+        images: [
+          "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg",
+        ],
+      };
+      fetch(
+        "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
+      )
+        .then((res) => res.json())
+        .then((data) => {
+          data.forEach((e) => {
+            console.log(e);
+            document.getElementsByClassName("main")[0].innerHTML += `
+          <div id="card">
+            <img src="${e.images}">
+            <h3>${e.name}</h3>
+            <p><span>Category:-</span>${e.category}</p>
+            <p><span>Force:-</span>${e.force}<p>
+              <p><span>Level:-</span>${e.level}<p>
+                 <p><span>Mechanic:-</span>${e.mechanic}<p>
+         <p><span>PrimaryMuscles:-</span>${e.primaryMuscles}<p>
+            </div>`;
+          });
+        });
+    </script>
+  </body>
+</html>

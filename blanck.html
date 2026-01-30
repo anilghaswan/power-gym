@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin-left: 500px;
+    }
+    .box:hover ~ .box-second {
+      display: block;
+    }
+    .box {
+      background-color: aqua;
+      width: 100px;
+      height: 30px;
+      display: block;
+    }
+    .box:hover {
+      background-color: rgb(30, 202, 202);
+    }
+    .box-second {
+      background-color: blueviolet;
+      height: 80px;
+      width: 300px;
+      display: none;
+      margin-top: 10px;
+      border-radius: 5px;
+      box-shadow: 5px 10px 10px rgb(175, 175, 175);
+    }
+  </style>
+  <body>
+    <div class="box"></div>
+    <div class="box-second"></div>
+  </body>
+</html>

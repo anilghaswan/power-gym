@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login-registration</title>
+    <link rel="stylesheet" href="login.css" />
+  </head>
+
+  <body>
+    <form id="contioner">
+      <div>
+        <h3>Login Form</h3>
+      </div>
+      <div class="button">
+        <button class="login">login</button>
+        <button class="sign-up">
+          <a href="file:///C:/Users/ACS/OneDrive/Desktop/fitlife/sign%20up.html"
+            >sign up</a
+          >
+        </button>
+      </div>
+      <br />
+      <label>First Name:-</label>
+      <input type="text" placeholder="inter first name" required />
+      <br />
+      <br />
+      <label>Last Name:-</label>
+      <br />
+      <input type="text" placeholder="inter last name" required /><br /><br />
+      <label>Gmail:-</label>
+      <br />
+      <input type="text" placeholder="inter your gmail" required />
+      <br />
+      <span class="span">forget password!</span>
+      <br />
+      <button class="submit" onclick="submit()">Submit</button>
+      <br />
+      <p>not a Mamber!<a href="#">Sign now</a></p>
+    </form>
+    <script>
+      function submit() {
+        alert(
+          "your form will be submited ! thankyou so much",
+          console.log("submit your password now!")
+        );
+      }
+      let contioner = document.getElementsByClassName("contioner")[0];
+      let login = document.getElementById("login-btn");
+
+      function hideshow() {
+        if (
+          contioner.style.display === "none" ||
+          contioner.style.display === ""
+        ) {
+          display.style.display = "block";
+        } else {
+          display.style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>

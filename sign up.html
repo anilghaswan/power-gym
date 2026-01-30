@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign up form</title>
+  </head>
+  <style>
+    body {
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #sign-up-form {
+      background-color: #fff;
+      width: 250px;
+      height: 320px;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 5px 5px 10px black;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    input {
+      width: 240px;
+      height: 25px;
+      border: 1px solid rgb(103, 103, 103);
+      margin-top: 5px;
+    }
+
+    button {
+      margin-left: 70px;
+      background-color: #ff4433;
+      color: #fff;
+      font-weight: bolder;
+      border: none;
+      border-radius: 5px;
+      height: 35px;
+      width: 100px;
+    }
+
+    button:hover {
+      background-color: #e03b2c;
+    }
+  </style>
+
+  <body>
+    <form id="sign-up-form">
+      <h2>sign up form</h2>
+      <label>Name:-</label><br />
+      <input type="text" id="Name" placeholder=" Name" required /><br /><br />
+      <label>E-Mail:-</label><br />
+      <input
+        type="text"
+        id="E-Mail"
+        placeholder=" E-Mail"
+        required
+      /><br /><br />
+      <label>password:-</label><br />
+      <input
+        type="text"
+        id="password"
+        placeholder="password"
+        required
+      /><br /><br />
+      <button type="submit" onclick="sinup()">sign-up</button>
+    </form>
+    <script>
+      let form = document.getElementById("sign-up-form");
+      let name = document.getElementById(" Name");
+      let email = document.getElementById("E-mail");
+      let password = document.getElementById("password");
+
+      function sinup() {
+        console.log(
+          "your account deatiles are submit ",
+          alert("your form will be  submit ")
+        );
+      }
+    </script>
+  </body>
+</html>

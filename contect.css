@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+}
+
+header {
+  background: #000;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #f44336;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f44336;
+}
+
+#contect {
+  color: #f44336;
+}
+
+.contect-image {
+  background-color: #f44336;
+  height: 400px;
+  width: 1200px;
+  background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Z3ltfGVufDB8fDB8fHww");
+  background-size: cover;
+}
+
+.contect-us {
+  height: 80px;
+  width: 500px;
+  background: #111;
+  box-sizing: border-box;
+  position: absolute;
+  margin-left: 350px;
+  margin-top: -50px;
+  text-align: center;
+}
+
+.contect-us h2 {
+  color: #f44336;
+  margin-top: 5px;
+
+}
+
+p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#contect-contioner {
+  height: 200px;
+  background-color: #000;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.contact-box {
+  height: 150px;
+  width: 300px;
+  border-radius: 10px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  background-color: #111;
+}
+.contact-box:hover{
+  box-shadow: 5px 10px 10px black;
+}
+.contact-box h3 {
+  margin-left: 110px;
+  font-size: 16px;
+  margin-top: 10px;
+  letter-spacing: 1px;
+  font-weight: lighter;
+}
+
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+#contact p {
+  font-size: 16px;
+}
+
+.G-Mail {
+  margin-left: 55px;
+  margin-top: 10px;
+}
+
+.contact-boxpra-1 {
+  margin: 5px 5px 10px 60px;
+  letter-spacing: 1px;
+  font-size: 14px;
+  font-weight: bolder;
+}
+
+.contact-image {
+  height: 40px;
+  width: 40px;
+  margin: 10px 0px 20px 130px;
+  padding-top: 10px;
+  background-color:none;
+  align-items: center;
+  font-size: 25px;
+}
+
+.contact-boxpra-2 {
+  margin-left: 95px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  font-weight: bolder;
+}
+#boxes-image{
+  display: flex;
+  box-sizing: border-box;
+  width: 200px;
+  height: 50px;
+  margin-left: 90px;
+  background-color:none;
+}
+.contact-boxpra-3 {
+  margin-left: 70px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+}
+.contact-images-box{
+  background-color: none;
+  font-size: 25px;
+  height: 38px;
+  width: 35px;
+  padding: 5px;
+  border: 1px solid #7b7b7b;
+  margin: 15px 0px 0px 10px;
+}
+  #login-btn {
+    background: #f44336;
+    padding: 5px 15px;
+    color: #fff;
+    border: none;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+
+  #login-btn:hover {
+    background: #e03e32;
+  }
+
+  #login-btn a:hover {
+    color: #fff;
+  }
